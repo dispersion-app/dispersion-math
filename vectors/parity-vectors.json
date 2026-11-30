@@ -1,0 +1,23 @@
+{
+  "normalCdf": [
+    { "x": 0.0, "expected": 0.5 },
+    { "x": 1.0, "expected": 0.84134475 },
+    { "x": -1.96, "expected": 0.02499790 }
+  ],
+  "probabilityInZone": [
+    {
+      "name": "7-iron centered on 160y green",
+      "club": { "id": "7i", "name": "7 Iron", "carryYards": 160, "carrySd": 8, "lateralSd": 10 },
+      "scenario": { "distanceToTargetYards": 160, "safeZoneWidthYards": 28, "safeZoneDepthYards": 26, "aimLateralYards": 0 },
+      "shortSideBias": 0.08,
+      "expected": 0.751148
+    },
+    {
+      "name": "8-iron 10y short suffers short-side penalty",
+      "club": { "id": "8i", "name": "8 Iron", "carryYards": 150, "carrySd": 7.5, "lateralSd": 9 },
+      "scenario": { "distanceToTargetYards": 160, "safeZoneWidthYards": 28, "safeZoneDepthYards": 26, "aimLateralYards": 0 },
+      "shortSideBias": 0.08,
+      "expected": 0.258787
+    }
+  ]
+}

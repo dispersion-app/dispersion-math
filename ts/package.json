@@ -1,0 +1,16 @@
+{
+  "name": "@dispersion-app/math",
+  "version": "0.1.0",
+  "description": "Zero-dependency bivariate Gaussian golf shot dispersion probability library",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/dispersion.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dispersion-app/dispersion-math.git"
+  }
+}
